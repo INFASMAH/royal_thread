@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "316617742152",
+    "project_id": "infas-fashion-mart",
+    "storage_bucket": "infas-fashion-mart.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:316617742152:android:c5c7cab0559ef683ed857d",
+        "android_client_info": {
+          "package_name": "com.example.royal_thread"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCE8dW2cdWe9ia9LFYbjOtxM2bttmjyfU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
